@@ -23,6 +23,40 @@
     326058,
     326097
   ],
+  "penalties": [
+    {
+      "player": "Jakubesh",
+      "game": 326069,
+      "points": 1,
+      "details": "finishing to early"
+    },
+    {
+      "player": "Carraspova",
+      "game": 326126,
+      "points": 3,
+      "details": "5 days absence",
+      "disqualification": true
+    },
+    {
+      "player": "Vacho",
+      "game": 326089,
+      "points": 1,
+      "details": "1 day absence"
+    }
+  ],
+  "replacements": [
+    {
+      "from": "Carraspova",
+      "to": "The exile knight",
+      "game": 326089
+    },
+    {
+      "from": "Carraspova",
+      "to": "The exile knight",
+      "game": 326126
+    }
+  ],
+  "isFinished": true,
   "promotions": 3,
   "relegations": 3
 }
