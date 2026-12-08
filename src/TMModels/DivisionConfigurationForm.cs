@@ -50,8 +50,8 @@ public class DivisionConfigurationForm
     public bool CanModifyLists => Penalties.Count == 0 && Replacements.Count == 0 && !IsFinished;
 
     public IEnumerable<DivisionConfigurationFormGame> GetPlayerGames(string? player) =>
-        string.IsNullOrWhiteSpace(player) ? Games : Players
-            .FirstOrDefault(p => p.Name == player)?.Games ?? Games;
+        (string.IsNullOrWhiteSpace(player) ? Games : Players
+            .FirstOrDefault(p => p.Name == player)?.Games ?? Games).OrderBy(g => g.Idx);
 
     public static ValidationResult? ValidatePlayers(IList<DivisionConfigurationFormPlayer> players, ValidationContext context)
     {
