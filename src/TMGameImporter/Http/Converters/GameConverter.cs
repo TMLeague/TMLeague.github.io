@@ -18,7 +18,7 @@ internal class GameConverter
         _logger = logger;
     }
 
-    public Game? Convert(int gameId, StateRaw stateRaw, StateRaw chatRaw, string logHtmlString)
+    public Game? Convert(int gameId, StateRaw stateRaw, StateRaw chatRaw, string logString)
     {
         var state = _stateConverter.Convert(stateRaw, chatRaw);
         if (state?.GameId != gameId)
@@ -29,7 +29,7 @@ internal class GameConverter
 
         var isStalling = state.Chat?.Contains("delay!", StringComparison.InvariantCultureIgnoreCase) ?? false;
 
-        var log = _logConverter.Convert(gameId, logHtmlString);
+        var log = _logConverter.Convert(gameId, logString);
 
         var westerosStats = GetWesteros(log?.Logs, state.Turn);
 

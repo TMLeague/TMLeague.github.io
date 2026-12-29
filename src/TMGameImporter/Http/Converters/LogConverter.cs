@@ -1,6 +1,7 @@
 ﻿using HtmlAgilityPack;
 using Microsoft.Extensions.Logging;
 using System.Globalization;
+using System.Text;
 using TMModels.ThroneMaster;
 
 namespace TMGameImporter.Http.Converters;
@@ -15,7 +16,166 @@ internal class LogConverter
         _logger = logger;
     }
 
-    public Log? Convert(int gameId, string htmlString)
+    #region AI generated code
+    public Log? Convert(int gameId, string logString)
+    {
+        var trimmed = logString.TrimStart('\uFEFF', ' ', '\t', '\r', '\n');
+        if (trimmed.StartsWith("\"Log ID\"", StringComparison.Ordinal) ||
+            trimmed.StartsWith("Log ID,", StringComparison.Ordinal))
+            return ConvertCsv(gameId, trimmed);
+
+        return ConvertHtml(gameId, logString);
+    }
+
+    // CSV export (?game={id}&show=log&csv): "Log ID",Turn,Phase,House,Time,Text
+    // It carries no game name, creation date, settings or RATED/UNRATED marker,
+    // so Name/Created/Settings stay empty and IsProfessional keeps the default.
+    private Log? ConvertCsv(int gameId, string csvString)
+    {
+        var rows = ParseCsv(csvString);
+        if (rows.Count < 2)
+        {
+            _logger.LogWarning($"Log {gameId} skipped, because the CSV log is empty.");
+            return null;
+        }
+
+        var header = rows[0];
+        int Column(string name) => header.FindIndex(
+            cell => string.Equals(cell.Trim(), name, StringComparison.OrdinalIgnoreCase));
+        var idColumn = Column("Log ID");
+        var turnColumn = Column("Turn");
+        var phaseColumn = Column("Phase");
+        var houseColumn = Column("House");
+        var timeColumn = Column("Time");
+        var textColumn = Column("Text");
+        if (idColumn < 0 || turnColumn < 0 || phaseColumn < 0 || houseColumn < 0 || timeColumn < 0 || textColumn < 0)
+        {
+            _logger.LogWarning($"Log {gameId} skipped, because the CSV header is unexpected: {string.Join(",", header)}");
+            return null;
+        }
+
+        string Field(List<string> row, int column) =>
+            column < row.Count ? row[column].Trim() : string.Empty;
+
+        var logItems = new List<LogItem>();
+        var lastTurn = 0;
+        foreach (var row in rows.Skip(1))
+        {
+            if (row.All(string.IsNullOrWhiteSpace))
+                continue;
+
+            var phaseText = Field(row, phaseColumn);
+            if (!TryParsePhase(phaseText, out var phase))
+            {
+                _logger.LogWarning($"  Error! Invalid log phase: {phaseText}");
+                continue;
+            }
+
+            // The Game End row has no turn; it belongs to the last turn played.
+            if (int.TryParse(Field(row, turnColumn), out var turn))
+                lastTurn = turn;
+            else
+                turn = lastTurn;
+
+            int? id = int.TryParse(Field(row, idColumn), out var parsedId) ? parsedId : null;
+            DateTime? date = DateTime.TryParse(Field(row, timeColumn), CultureInfo.InvariantCulture,
+                DateTimeStyles.None, out var parsedDate)
+                ? parsedDate
+                : null;
+
+            logItems.Add(new LogItem(id, turn, phase, Field(row, houseColumn), Field(row, textColumn), date));
+        }
+
+        return new Log(gameId, string.Empty, DateTimeOffset.MinValue, true, new Settings(), logItems);
+    }
+
+    private static bool TryParsePhase(string phaseText, out Phase phase)
+    {
+        // CSV phase names differ from the old HTML ones (RAVEN / POWER / GAME END).
+        switch (phaseText)
+        {
+            case "Messenger Raven":
+                phase = Phase.Raven;
+                return true;
+            case "Consolidate Power":
+                phase = Phase.Power;
+                return true;
+            case "Game End":
+                phase = Phase.GameEnd;
+                return true;
+            default:
+                return Enum.TryParse(phaseText.Replace(" ", ""), true, out phase);
+        }
+    }
+
+    private static List<List<string>> ParseCsv(string csvString)
+    {
+        var rows = new List<List<string>>();
+        var row = new List<string>();
+        var field = new StringBuilder();
+        var inQuotes = false;
+
+        void EndField()
+        {
+            row.Add(field.ToString());
+            field.Clear();
+        }
+
+        void EndRow()
+        {
+            EndField();
+            rows.Add(row);
+            row = new List<string>();
+        }
+
+        for (var i = 0; i < csvString.Length; i++)
+        {
+            var c = csvString[i];
+            if (inQuotes)
+            {
+                if (c == '"')
+                {
+                    if (i + 1 < csvString.Length && csvString[i + 1] == '"')
+                    {
+                        field.Append('"');
+                        i++;
+                    }
+                    else
+                    {
+                        inQuotes = false;
+                    }
+                }
+                else
+                {
+                    field.Append(c);
+                }
+            }
+            else if (c == '"' && field.Length == 0)
+            {
+                inQuotes = true;
+            }
+            else if (c == ',')
+            {
+                EndField();
+            }
+            else if (c == '\n')
+            {
+                EndRow();
+            }
+            else if (c != '\r')
+            {
+                field.Append(c);
+            }
+        }
+
+        if (field.Length > 0 || row.Count > 0)
+            EndRow();
+
+        return rows;
+    }
+    #endregion
+
+    private Log? ConvertHtml(int gameId, string htmlString)
     {
         var html = new HtmlDocument();
         html.LoadHtml(htmlString);

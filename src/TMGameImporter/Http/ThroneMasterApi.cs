@@ -33,7 +33,7 @@ internal class ThroneMasterApi(IMemoryCache cache, HttpClient client, ILogger<Th
     public async Task<string?> GetLog(int gameId, CancellationToken cancellationToken)
     {
         return await Get($"TM log \"{gameId}\"",
-            $"?game={gameId}&show=log",
+            $"?game={gameId}&show=log&csv",
             cancellationToken);
     }
 
