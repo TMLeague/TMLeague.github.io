@@ -1,5 +1,6 @@
 ﻿using Microsoft.Extensions.Logging;
 using TMGameImporter.Http.Converters.Models;
+using TMGameImporter.Services.Import;
 using TMModels;
 using TMModels.ThroneMaster;
 
@@ -10,11 +11,13 @@ internal class GameConverter
     private readonly LogConverter _logConverter;
     private readonly StateConverter _stateConverter;
     private readonly ILogger<GameConverter> _logger;
+    private readonly ImportReport _report;
 
-    public GameConverter(LogConverter logConverter, StateConverter stateConverter, ILogger<GameConverter> logger)
+    public GameConverter(LogConverter logConverter, StateConverter stateConverter, ImportReport report, ILogger<GameConverter> logger)
     {
         _logConverter = logConverter;
         _stateConverter = stateConverter;
+        _report = report;
         _logger = logger;
     }
 
@@ -145,6 +148,7 @@ internal class GameConverter
         catch (Exception ex)
         {
             _logger.LogWarning(ex, "Calculating stats for game {gameId} failed.", state.GameId);
+            _report.Warning($"Game {state.GameId}: calculating stats failed ({ex.Message}), game imported without stats");
         }
         return houses;
     }

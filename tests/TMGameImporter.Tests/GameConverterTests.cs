@@ -1,8 +1,9 @@
-using System.Text.Json;
 using FakeItEasy;
 using FluentAssertions;
 using Microsoft.Extensions.Logging;
+using System.Text.Json;
 using TMGameImporter.Http.Converters;
+using TMGameImporter.Services.Import;
 using TMModels;
 using TMModels.ThroneMaster;
 
@@ -14,9 +15,9 @@ public class GameConverterTests
 
     public GameConverterTests()
     {
-        var logConverter = new LogConverter(A.Fake<ILogger<LogConverter>>());
+        var logConverter = new LogConverter(A.Fake<ILogger<LogConverter>>(), new ImportReport());
         var stateConverter = new StateConverter(A.Fake<ILogger<StateConverter>>());
-        _gameConverter = new GameConverter(logConverter, stateConverter, A.Fake<ILogger<GameConverter>>());
+        _gameConverter = new GameConverter(logConverter, stateConverter, new ImportReport(), A.Fake<ILogger<GameConverter>>());
     }
 
     [Fact]
@@ -29,7 +30,7 @@ public class GameConverterTests
             File.ReadAllText(Path.Combine(dataDirectory, $"{gameId}_gamedata.json")),
             new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
         var chat = JsonSerializer.Deserialize<StateRaw>(
-            File.ReadAllText(Path.Combine(dataDirectory, $"{gameId}_chat.json")), 
+            File.ReadAllText(Path.Combine(dataDirectory, $"{gameId}_chat.json")),
             new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
         var logHtml = File.ReadAllText(Path.Combine(dataDirectory, $"{gameId}_log.html"));
 

@@ -2,6 +2,7 @@ using FakeItEasy;
 using FluentAssertions;
 using Microsoft.Extensions.Logging;
 using TMGameImporter.Http.Converters;
+using TMGameImporter.Services.Import;
 using TMModels;
 using TMModels.ThroneMaster;
 
@@ -9,7 +10,13 @@ namespace TMGameImporter.Tests;
 
 public class LogConverterTests
 {
-    private readonly LogConverter _logConverter = new(A.Fake<ILogger<LogConverter>>());
+    private readonly ImportReport _report = new();
+    private readonly LogConverter _logConverter;
+
+    public LogConverterTests()
+    {
+        _logConverter = new LogConverter(A.Fake<ILogger<LogConverter>>(), _report);
+    }
 
     [Fact]
     public void Should_Convert_Csv_Log()
@@ -65,5 +72,20 @@ public class LogConverterTests
         var log = _logConverter.Convert(1, "ERROR: Invalid Game ID!");
 
         log.Should().BeNull();
+    }
+
+    [Fact]
+    public void Should_Report_Skipped_Rows_With_Unknown_Phase()
+    {
+        var logCsv = "\"Log ID\",Turn,Phase,House,Time,Text\n" +
+                     "1,1,Planning,Stark,\"2026-09-15 16:56:18\",\"Stark set his orders.\"\n" +
+                     "2,1,New Phase,Stark,\"2026-09-15 17:56:18\",\"Something new.\"";
+
+        var log = _logConverter.Convert(326114, logCsv);
+
+        log.Should().NotBeNull();
+        log!.Logs.Should().HaveCount(1);
+        _report.WarningCount.Should().Be(1);
+        _report.ToMarkdown().Should().Contain("Game 326114: 1 log row(s) skipped");
     }
 }

@@ -61,6 +61,7 @@ var host = Host.CreateDefaultBuilder(args)
             })
             .Services
             .AddScoped<IMemoryCache, MemoryCache>()
+            .AddSingleton<ImportReport>()
             //.AddScoped<FixingService>()
             .AddScoped<StateConverter>()
             .AddScoped<GameConverter>()
@@ -93,12 +94,15 @@ logger.LogInformation(
 //await fixingService.FixHouses();
 //return;
 
+var report = scope.ServiceProvider.GetRequiredService<ImportReport>();
+
 if (options.Value.Games is { Length: > 0 })
 {
     var gameImportingService = scope.ServiceProvider.GetRequiredService<GameImportingService>();
     foreach (var gameId in options.Value.Games)
         await gameImportingService.Import(gameId, cts.Token);
 
+    Environment.ExitCode = report.WriteSummary(logger);
     return;
 }
 
@@ -110,6 +114,8 @@ await summaryCalculatingService.Calculate(cts.Token);
 
 var playerCalculatingService = scope.ServiceProvider.GetRequiredService<PlayerCalculatingService>();
 await playerCalculatingService.Calculate(cts.Token);
+
+Environment.ExitCode = report.WriteSummary(logger);
 
 string[] ArgumentsString() =>
     [

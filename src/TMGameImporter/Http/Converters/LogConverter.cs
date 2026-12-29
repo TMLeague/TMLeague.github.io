@@ -2,6 +2,7 @@
 using Microsoft.Extensions.Logging;
 using System.Globalization;
 using System.Text;
+using TMGameImporter.Services.Import;
 using TMModels.ThroneMaster;
 
 namespace TMGameImporter.Http.Converters;
@@ -10,10 +11,12 @@ internal class LogConverter
 {
     private const string CreatedNodeInnerTextStart = "Created ";
     private readonly ILogger<LogConverter> _logger;
+    private readonly ImportReport _report;
 
-    public LogConverter(ILogger<LogConverter> logger)
+    public LogConverter(ILogger<LogConverter> logger, ImportReport report)
     {
         _logger = logger;
+        _report = report;
     }
 
     #region AI generated code
@@ -36,6 +39,7 @@ internal class LogConverter
         if (rows.Count < 2)
         {
             _logger.LogWarning($"Log {gameId} skipped, because the CSV log is empty.");
+            _report.Warning($"Game {gameId}: CSV log is empty, game imported without log statistics");
             return null;
         }
 
@@ -51,6 +55,7 @@ internal class LogConverter
         if (idColumn < 0 || turnColumn < 0 || phaseColumn < 0 || houseColumn < 0 || timeColumn < 0 || textColumn < 0)
         {
             _logger.LogWarning($"Log {gameId} skipped, because the CSV header is unexpected: {string.Join(",", header)}");
+            _report.Warning($"Game {gameId}: unexpected CSV log header ({string.Join(",", header)}), game imported without log statistics");
             return null;
         }
 
@@ -58,6 +63,7 @@ internal class LogConverter
             column < row.Count ? row[column].Trim() : string.Empty;
 
         var logItems = new List<LogItem>();
+        var skippedRows = 0;
         var lastTurn = 0;
         foreach (var row in rows.Skip(1))
         {
@@ -68,6 +74,7 @@ internal class LogConverter
             if (!TryParsePhase(phaseText, out var phase))
             {
                 _logger.LogWarning($"  Error! Invalid log phase: {phaseText}");
+                skippedRows++;
                 continue;
             }
 
@@ -85,6 +92,9 @@ internal class LogConverter
 
             logItems.Add(new LogItem(id, turn, phase, Field(row, houseColumn), Field(row, textColumn), date));
         }
+
+        if (skippedRows > 0)
+            _report.Warning($"Game {gameId}: {skippedRows} log row(s) skipped because of an unknown phase");
 
         return new Log(gameId, string.Empty, DateTimeOffset.MinValue, true, new Settings(), logItems);
     }
@@ -183,6 +193,7 @@ internal class LogConverter
         if (html.DocumentNode.InnerText.Contains("ERROR: Invalid Game ID!"))
         {
             _logger.LogWarning($"Log {gameId} skipped, because it's invalid game ID.");
+            _report.Warning($"Game {gameId}: invalid game ID in log, game imported without log statistics");
             return null;
         }
 
@@ -204,7 +215,7 @@ internal class LogConverter
         var isProfessional = !proNode.InnerText.Contains("UNRATED GAME");
 
         var settings = GetSettings(html);
-        var logItems = GetLog(html);
+        var logItems = GetLog(gameId, html);
 
         return new Log(gameId, name, created, isProfessional, settings, logItems);
     }
@@ -226,10 +237,11 @@ internal class LogConverter
         return settings;
     }
 
-    private List<LogItem> GetLog(HtmlDocument html)
+    private List<LogItem> GetLog(int gameId, HtmlDocument html)
     {
         var tableNode = html.DocumentNode.SelectSingleNode("/html[1]/body[1]/table[1]/tr[1]/td[1]/table[1]");
         var logItems = new List<LogItem>();
+        var skippedRows = 0;
         foreach (var settingsNode in tableNode.ChildNodes
                      .Where(sn => sn.NodeType == HtmlNodeType.Element)
                      .Skip(1))
@@ -244,6 +256,7 @@ internal class LogConverter
             if (turn == null)
             {
                 _logger.LogWarning($"  Error! Invalid log turn: {cellNodes[1].InnerText}");
+                skippedRows++;
                 continue;
             }
 
@@ -251,6 +264,7 @@ internal class LogConverter
             if (!Enum.TryParse<Phase>(phaseText, true, out var phase))
             {
                 _logger.LogWarning($"  Error! Invalid log phase: {cellNodes[2].InnerText}");
+                skippedRows++;
                 continue;
             }
 
@@ -264,6 +278,9 @@ internal class LogConverter
             var logItem = new LogItem(id, turn.Value, phase, player, message, date);
             logItems.Add(logItem);
         }
+
+        if (skippedRows > 0)
+            _report.Warning($"Game {gameId}: {skippedRows} log row(s) skipped because of an invalid turn or phase");
 
         return logItems;
     }
