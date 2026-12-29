@@ -1,0 +1,534 @@
+﻿"Log ID",Turn,Phase,House,Time,Text
+1,1,Planning,Lannister,"2026-09-15 16:56:18","Lannister set his orders."
+2,1,Planning,Tyrell,"2026-09-15 17:00:03","Tyrell set his orders."
+3,1,Planning,Baratheon,"2026-09-15 17:16:07","Baratheon set his orders."
+4,1,Planning,Greyjoy,"2026-09-15 17:37:18","Greyjoy set his orders."
+5,1,Planning,Stark,"2026-09-15 17:56:24","Stark set his orders."
+6,1,Planning,Martell,"2026-09-15 17:59:07","Martell set his orders."
+7,1,"Messenger Raven",Lannister,"2026-09-15 21:35:30","Lannister decided to look in the Wildling deck."
+8,1,March,Lannister,"2026-09-15 21:35:50","Lannister knows things."
+9,1,March,Baratheon,"2026-09-15 21:41:08","Baratheon has sailed from Shipbreaker Bay
+- for Blackwater Bay with 2 Ships."
+10,1,March,Stark,"2026-09-15 22:10:28","Stark has sailed from The Shivering Sea
+- for The Narrow Sea with 1 Ships."
+11,1,March,Martell,"2026-09-16 05:11:21","Martell has sailed from Sea of Dorne
+- for East Summer Sea with 1 Ships."
+12,1,March,Greyjoy,"2026-09-16 06:25:40","Greyjoy marched out of Pyke
+- to Flint's Finger with 1 Knights.
+- to Seagard with 1 Footmen."
+13,1,March,Tyrell,"2026-09-16 07:10:02","Tyrell has sailed from Redwyne Straights
+- for West Summer Sea with 1 Ships."
+14,1,March,Martell,"2026-09-16 07:52:15","Martell marched out of Salt Shore
+- to Yronwood with 1 Footmen."
+15,1,March,Greyjoy,"2026-09-16 08:52:35","Greyjoy has sailed from Ironman's Bay
+- for Sunset Sea with 1 Ships."
+16,1,March,Tyrell,"2026-09-16 14:06:26","Tyrell marched out of Highgarden
+- to Oldtown with 1 Knights.
+- to The Arbor with 1 Footmen."
+17,1,"Consolidate Power",Baratheon,"2026-09-16 14:17:07","Baratheon resolved his Consolidate Power Order in Kingswood. New Power Tokens: +2"
+18,1,"Consolidate Power",Lannister,"2026-09-16 15:13:02","Lannister resolved his special Consolidate Power Order token in Lannisport and mustered new units:
+- 1 Knights |"
+19,1,"Consolidate Power",Stark,"2026-09-16 17:29:40","Stark resolved his special Consolidate Power Order token in Winterfell and mustered new units:
+- 2 Ships |"
+20,1,"Consolidate Power",Martell,"2026-09-16 18:52:30","Martell resolved his special Consolidate Power Order token in Sunspear and mustered new units:
+- 2 Ships |"
+21,1,"Consolidate Power",Baratheon,"2026-09-16 21:17:48","Baratheon resolved his special Consolidate Power Order token in Dragonstone and mustered new units:
+- 2 Ships |"
+22,1,"Consolidate Power",,"2026-09-16 21:17:48","Houses consolidate new power:
+- Lannister(+3) - Stark(+1) - Tyrell(+2) - Greyjoy(+2) "
+23,2,Westeros,Baratheon,"2026-09-16 21:18:40","'A Throne of Blades (W)' - The holder of the Iron Throne chose no effect or new event for this turn."
+24,2,Westeros,,"2026-09-16 21:18:40","Last Days of Summer (W)"
+25,2,Westeros,,"2026-09-16 21:18:40","Feast for Crows (W)"
+26,2,Planning,Baratheon,"2026-09-16 21:19:37","Baratheon set his orders."
+27,2,Planning,Tyrell,"2026-09-16 21:23:21","Tyrell set his orders."
+28,2,Planning,Martell,"2026-09-16 21:24:53","Martell set his orders."
+29,2,Planning,Lannister,"2026-09-16 21:29:13","Lannister set his orders."
+30,2,Planning,Stark,"2026-09-16 22:22:28","Stark set his orders."
+31,2,Planning,Greyjoy,"2026-09-16 23:04:22","Greyjoy set his orders."
+32,2,Raid,Lannister,"2026-09-17 06:22:51","Lannister did not use the messenger raven."
+33,2,Raid,Baratheon,"2026-09-17 07:05:16","Baratheon raided the Support(+1) Order in The Narrow Sea."
+34,2,Raid,,"2026-09-17 07:05:16","Unusable Raid Order has been removed from East Summer Sea."
+35,2,March,Baratheon,"2026-09-17 07:05:23","Baratheon marched out of Dragonstone
+- to Kingswood with 1 Knights and 1 Footmen."
+36,2,March,Lannister,"2026-09-17 07:26:24","Lannister marched out of Lannisport
+- to Riverrun with 1 Footmen.
+- to Stoney Sept with 2 Knights."
+37,2,March,Stark,"2026-09-17 08:44:22","Stark marched out of Winterfell
+- to White Harbor with 1 Knights and 1 Footmen."
+38,2,March,Martell,"2026-09-17 09:04:25","Martell marched out of Sunspear
+- to Yronwood with 1 Knights and 1 Footmen."
+39,2,March,Greyjoy,"2026-09-17 14:46:30","Greyjoy has sailed from the Port of Pyke
+- for Ironman's Bay with 1 Ships."
+40,2,March,Tyrell,"2026-09-17 14:52:32","Tyrell marched out of Oldtown
+- to Dornish Marches with 1 Knights."
+41,2,March,Baratheon,"2026-09-17 14:55:02","Baratheon marched out of Kingswood
+- to Crackclaw Point with 1 Footmen.
+- to King's Landing with 1 Knights and defeated the deployed neutral forces there."
+42,2,March,Lannister,"2026-09-17 17:05:40","Lannister marched out of Stoney Sept
+- to Harrenhal with 1 Footmen.
+- to Blackwater with 1 Knights."
+43,2,March,Stark,"2026-09-17 17:36:42","Stark marched out of White Harbor
+- to Karhold with 1 Footmen.
+- to Moat Cailin with 1 Footmen."
+44,2,March,Martell,"2026-09-17 19:30:36","Martell has sailed from the Port of Sunspear
+- for East Summer Sea with 1 Ships."
+45,2,March,Greyjoy,"2026-09-17 20:20:20","Greyjoy removed his March Order in Sunset Sea."
+46,2,March,Tyrell,"2026-09-17 21:32:40","Tyrell marched out of Dornish Marches
+- to The Reach with 1 Knights."
+47,2,March,Martell,"2026-09-17 21:44:49","Martell marched out of Yronwood
+- to Storms End with 1 Knights.
+- to Prince's Pass with 1 Footmen.
+- to Starfall with 1 Footmen."
+48,2,"Consolidate Power",,"2026-09-17 21:44:49","Houses consolidate new power:
+- no house could consolidate any power."
+49,3,Westeros,,"2026-09-17 21:44:49","Baratheon got new supplies (2)."
+50,3,Westeros,,"2026-09-17 21:44:49","Lannister got new supplies (5)."
+51,3,Westeros,,"2026-09-17 21:44:49","Stark got new supplies (1)."
+52,3,Westeros,,"2026-09-17 21:44:49","Martell got new supplies (3)."
+53,3,Westeros,,"2026-09-17 21:44:49","Greyjoy got new supplies (3)."
+54,3,Westeros,,"2026-09-17 21:44:49","Tyrell got new supplies (2)."
+55,3,Westeros,Martell,"2026-09-17 21:45:07","Martell exerted a power of [0] for the Iron Throne track."
+56,3,Westeros,Tyrell,"2026-09-17 22:01:22","Tyrell exerted a power of [0] for the Iron Throne track."
+57,3,Westeros,Lannister,"2026-09-17 22:01:42","Lannister exerted a power of [2] for the Iron Throne track."
+58,3,Westeros,Stark,"2026-09-17 22:02:32","Stark exerted a power of [0] for the Iron Throne track."
+59,3,Westeros,Baratheon,"2026-09-17 22:10:00","Baratheon exerted a power of [1] for the Iron Throne track."
+60,3,Westeros,Greyjoy,"2026-09-17 22:11:58","Greyjoy exerted a power of [0] for the Iron Throne track."
+61,3,Westeros,Baratheon,"2026-09-17 22:13:46","Baratheon resolved tied bids. New order of the Iron Throne track:
+- [2] Baratheon | [1] Lannister | [3] Stark | [5] Tyrell | [6] Greyjoy | [4] Martell |"
+62,3,Westeros,Baratheon,"2026-09-17 22:14:07","Baratheon exerted a power of [4] for the Fiefdoms track."
+63,3,Westeros,Lannister,"2026-09-17 22:17:06","Lannister exerted a power of [0] for the Fiefdoms track."
+64,3,Westeros,Greyjoy,"2026-09-17 22:17:55","Greyjoy exerted a power of [4] for the Fiefdoms track."
+65,3,Westeros,Stark,"2026-09-17 22:19:35","Stark exerted a power of [3] for the Fiefdoms track."
+66,3,Westeros,Tyrell,"2026-09-18 00:31:10","Tyrell exerted a power of [0] for the Fiefdoms track."
+67,3,Westeros,Martell,"2026-09-18 06:21:21","Martell exerted a power of [0] for the Fiefdoms track."
+68,3,Westeros,Lannister,"2026-09-18 08:46:31","Lannister resolved tied bids. New order of the Fiefdoms track:
+- [2] Baratheon | [4] Lannister | [3] Stark | [5] Tyrell | [1] Greyjoy | [6] Martell |"
+69,3,Westeros,Lannister,"2026-09-18 08:46:53","Lannister exerted a power of [4] for the King's Court track."
+70,3,Westeros,Baratheon,"2026-09-18 08:58:35","Baratheon exerted a power of [0] for the King's Court track."
+71,3,Westeros,Stark,"2026-09-18 09:01:52","Stark exerted a power of [3] for the King's Court track."
+72,3,Westeros,Martell,"2026-09-18 09:13:37","Martell exerted a power of [1] for the King's Court track."
+73,3,Westeros,Tyrell,"2026-09-18 09:34:21","Tyrell exerted a power of [4] for the King's Court track."
+74,3,Westeros,Greyjoy,"2026-09-18 10:30:44","Greyjoy exerted a power of [0] for the King's Court track."
+75,3,Westeros,Lannister,"2026-09-18 12:24:53","Lannister resolved tied bids. New order of the King's Court track:
+- [6] Baratheon | [1] Lannister | [3] Stark | [2] Tyrell | [5] Greyjoy | [4] Martell |"
+76,3,Westeros,,"2026-09-18 12:24:53","Wildlings Attack: Stark deployed a power of [0] against the wildlings."
+77,3,Westeros,Lannister,"2026-09-18 12:25:03","Wildlings Attack: Lannister deployed a power of [2] against the wildlings."
+78,3,Westeros,Martell,"2026-09-18 12:59:13","Wildlings Attack: Martell deployed a power of [1] against the wildlings."
+79,3,Westeros,Tyrell,"2026-09-18 13:08:25","Wildlings Attack: Tyrell deployed a power of [1] against the wildlings."
+80,3,Westeros,Baratheon,"2026-09-18 13:19:01","Wildlings Attack: Baratheon deployed a power of [1] against the wildlings."
+81,3,Westeros,Greyjoy,"2026-09-18 13:52:22","Wildlings Attack: Greyjoy deployed a power of [1] against the wildlings."
+82,3,Westeros,,"2026-09-18 13:52:22","Drawn Wildling card: The Horde Descends"
+83,3,Westeros,Stark,"2026-09-18 15:38:12","The Wildlings overwhelmed Stark's troops.
+- Following units were killed: 1 Footmen | 1 Ships |"
+84,3,Westeros,Lannister,"2026-09-18 19:07:41","The Wildlings overwhelmed Lannister's troops.
+- Following units were killed: 1 Ships |"
+85,3,Westeros,Baratheon,"2026-09-18 19:54:47","The Wildlings overwhelmed Baratheon's troops.
+- Following units were killed: 1 Ships |"
+86,3,Westeros,Martell,"2026-09-18 22:48:47","The Wildlings overwhelmed Martell's troops.
+- Following units were killed: 1 Ships |"
+87,3,Westeros,Tyrell,"2026-09-19 00:21:44","The Wildlings overwhelmed Tyrell's troops.
+- Following units were killed: 1 Footmen | "
+88,3,Westeros,Greyjoy,"2026-09-19 00:30:22","The Wildlings overwhelmed Greyjoy's troops.
+- Following units were killed: 1 Footmen | "
+89,3,Planning,Greyjoy,"2026-09-19 00:31:14","Greyjoy set his orders."
+90,3,Planning,Tyrell,"2026-09-19 00:32:09","Tyrell set his orders."
+91,3,Planning,Lannister,"2026-09-19 03:25:48","Lannister set his orders."
+92,3,Planning,Martell,"2026-09-19 05:55:43","Martell set his orders."
+93,3,Planning,Baratheon,"2026-09-19 07:20:44","Baratheon set his orders."
+94,3,Planning,Stark,"2026-09-19 07:30:53","Stark set his orders."
+95,3,"Messenger Raven",Lannister,"2026-09-19 10:05:13","Lannister decided to look in the Wildling deck."
+96,3,Raid,,"2026-09-19 10:05:40","Unusable Raid Order has been removed from East Summer Sea."
+97,3,Raid,Lannister,"2026-09-19 10:05:40","Lannister placed the card at the bottom of the Wildling deck."
+98,3,Raid,Lannister,"2026-09-19 10:06:08","Lannister raided the Raid Order in Crackclaw Point."
+99,3,March,Martell,"2026-09-19 13:58:49","Martell marched out of Storms End
+- to The Boneway with 1 Knights."
+100,3,March,Tyrell,"2026-09-19 14:06:33","Tyrell removed his March(+1) Order in The Reach."
+101,3,March,Greyjoy,"2026-09-19 19:52:43","Greyjoy has sailed from Sunset Sea
+- for Bay of Ice with 1 Ships."
+102,3,March,Greyjoy,"2026-09-20 13:40:16","Greyjoy marched out of Flint's Finger -> Battle!
+[Attack] 2026/09/20, 13:40: Greyjoy is attacking Stark in Winterfell from Flint's Finger with 1 Knights"
+103,3,Battle,Greyjoy,"2026-09-20 13:40:19","Greyjoy chose (2) Balon Greyjoy to lead his forces."
+104,3,Battle,Stark,"2026-09-20 14:01:28","Stark chose (2) Roose Bolton to lead his forces."
+105,3,Battle,Stark,"2026-09-20 14:01:33","Stark lost the battle and was not able to withdraw his units."
+106,3,"Consolidate Power",Lannister,"2026-09-20 14:25:29","Lannister resolved his special Consolidate Power Order token in Riverrun and mustered new units:
+- 2 Footmen |"
+107,3,"Consolidate Power",Stark,"2026-09-20 14:52:25","Stark resolved his special Consolidate Power Order token in White Harbor and mustered new units:
+- 1 Ships |"
+108,3,"Consolidate Power",Martell,"2026-09-20 17:25:18","Martell resolved his Consolidate Power Order in Prince's Pass. New Power Tokens: +2"
+109,3,"Consolidate Power",Martell,"2026-09-20 17:25:30","Martell resolved his special Consolidate Power Order token in Starfall and mustered new units:
+- 1 Ships |"
+110,3,"Consolidate Power",,"2026-09-20 17:25:30","Houses consolidate new power:
+- Baratheon(+5) - Lannister(+4) - Stark(+2) - Tyrell(+2) - Greyjoy(+2)"
+111,4,Westeros,Lannister,"2026-09-20 17:31:13","Lannister mustered new units:
+- 2 Footmen | 1 Knights | 1 Ships |"
+112,4,Westeros,Baratheon,"2026-09-20 21:07:20","Baratheon mustered new units:
+- 1 Footmen | 1 Knights | 2 Ships |"
+113,4,Westeros,Stark,"2026-09-20 21:36:50","Stark mustered new units:
+- 1 Footmen |"
+114,4,Westeros,Martell,"2026-09-21 06:53:41","Martell mustered new units:
+- 4 Footmen | 1 Ships |"
+115,4,Westeros,Tyrell,"2026-09-21 07:53:43","Tyrell mustered new units:
+- 3 Footmen | 2 Ships |"
+116,4,Westeros,Greyjoy,"2026-09-21 13:25:23","Greyjoy mustered new units:
+- 4 Footmen | 3 Ships |"
+117,4,Westeros,Lannister,"2026-09-21 13:51:32","'Dark Wings, Dark Words (W)' - The holder of the Messenger Raven chose the following event: 'Game of Thrones'"
+118,4,Westeros,,"2026-09-21 13:51:32","Game of Thrones - Houses consolidated new powers:
+- Baratheon(+5) - Lannister(+4) - Stark(+1) - Tyrell(+1) - Greyjoy(+3) - Martell(+4)"
+119,4,Westeros,,"2026-09-21 13:51:32","Rains of Autumn (W)"
+120,4,Planning,Lannister,"2026-09-21 13:53:56","Lannister set his orders."
+121,4,Planning,Martell,"2026-09-21 13:55:15","Martell set his orders."
+122,4,Planning,Tyrell,"2026-09-21 13:59:51","Tyrell set his orders."
+123,4,Planning,Stark,"2026-09-21 14:00:04","Stark set his orders."
+124,4,Planning,Baratheon,"2026-09-21 15:07:08","Baratheon set his orders."
+125,4,Planning,Greyjoy,"2026-09-21 19:33:28","Greyjoy set his orders."
+126,4,"Messenger Raven",Lannister,"2026-09-21 21:26:37","Lannister decided to look in the Wildling deck."
+127,4,Raid,,"2026-09-21 21:27:12","Unusable Raid Order has been removed from Sunset Sea."
+128,4,Raid,,"2026-09-21 21:27:12","Unusable Raid Order has been removed from Winterfell."
+129,4,Raid,,"2026-09-21 21:27:12","Unusable Raid Order has been removed from East Summer Sea."
+130,4,Raid,Lannister,"2026-09-21 21:27:12","Lannister placed the card at the bottom of the Wildling deck."
+131,4,Raid,Lannister,"2026-09-21 21:27:18","Lannister raided the Raid Order in Crackclaw Point."
+132,4,March,Lannister,"2026-09-21 21:29:24","Lannister marched out of Riverrun
+- to Harrenhal with 1 Footmen.
+- to Stoney Sept with 1 Knights.
+- to Searoad Marches with 1 Footmen."
+133,4,March,Baratheon,"2026-09-21 22:28:49","Baratheon marched out of King's Landing -> Battle!
+[Attack] 2026/09/21, 22:28: Baratheon is attacking Tyrell in The Reach from King's Landing with 2 Knights"
+134,4,Battle,Baratheon,"2026-09-21 22:28:52","Baratheon chose (3) Renly Baratheon to lead his forces."
+135,4,Battle,Tyrell,"2026-09-21 23:18:36","Tyrell chose (2) Ser Garlan Tyrell to lead his forces."
+136,4,Battle,Tyrell,"2026-09-21 23:19:00","Tyrell lost the battle and withdrew to Dornish Marches."
+137,4,Battle,Baratheon,"2026-09-21 23:20:08","Baratheon resolved (3) Renly Baratheon's special ability.
+- a Footmen unit in Kingswood has been upgraded to a Knight."
+138,4,March,Stark,"2026-09-22 06:33:28","Stark marched out of Karhold
+- to White Harbor with 1 Footmen."
+139,4,March,Martell,"2026-09-22 06:34:19","Martell marched out of Starfall
+- to Salt Shore with 1 Footmen."
+140,4,March,Tyrell,"2026-09-22 08:26:50","Tyrell has set sail from West Summer Sea. -> Battle!
+[Attack] 2026/09/22, 08:26: Tyrell is attacking Greyjoy in Sunset Sea from West Summer Sea with 1 Ships"
+141,4,Battle,Tyrell,"2026-09-22 08:26:54","Tyrell chose (1) Margaery Tyrell to lead his forces."
+142,4,Battle,Greyjoy,"2026-09-22 18:20:27","Greyjoy chose (1) Dagmer Cleftjaw to lead his forces."
+143,4,Battle,Tyrell,"2026-09-22 18:29:41","Tyrell lost the battle and withdrew to West Summer Sea."
+144,4,March,Greyjoy,"2026-09-22 18:45:32","Greyjoy marched out of Seagard
+- to Winterfell with 1 Footmen.
+- to The Stony Shore with 1 Footmen."
+145,4,March,Baratheon,"2026-09-22 18:57:07","Baratheon has set sail from Shipbreaker Bay. -> Battle!
+[Attack] 2026/09/22, 18:57: Baratheon is attacking Stark in The Narrow Sea from Shipbreaker Bay with 1 Ships"
+146,4,Battle,Baratheon,"2026-09-22 18:57:09","Baratheon chose (1) Melisandre to lead his forces."
+147,4,Battle,Stark,"2026-09-22 18:59:16","Stark chose (0) Catelyn Stark to lead his forces."
+148,4,Battle,Baratheon,"2026-09-22 19:07:14","Baratheon lost the battle and withdrew to Shipbreaker Bay."
+149,4,March,Stark,"2026-09-22 19:11:20","Stark marched out of White Harbor
+- to Karhold with 1 Footmen.
+- to The Twins with 1 Footmen."
+150,4,March,Martell,"2026-09-22 20:53:29","Martell removed his March Order in The Boneway."
+151,4,"Consolidate Power",Lannister,"2026-09-22 21:57:14","Lannister resolved his special Consolidate Power Order token in Lannisport and mustered new units:
+- 1 Knights |"
+152,4,"Consolidate Power",Martell,"2026-09-23 06:10:31","Martell resolved his special Consolidate Power Order token in Sunspear and mustered new units:
+- 1 Footmen | 1 Ships |"
+153,4,"Consolidate Power",Tyrell,"2026-09-23 06:55:46","Tyrell resolved his special Consolidate Power Order token in Oldtown and mustered new units:
+- 1 Siege Engines |"
+154,4,"Consolidate Power",,"2026-09-23 06:55:46","Houses consolidate new power:
+- Baratheon(+3) - Lannister(+4) - Tyrell(+2) - Greyjoy(+2) - Martell(+3)"
+155,5,Westeros,,"2026-09-23 06:55:46","Last Days of Summer (W)"
+156,5,Westeros,,"2026-09-23 06:55:46","Game of Thrones - Houses consolidated new powers:
+- Baratheon(+5) - Lannister(+4) - Stark(+2) - Tyrell(+2) - Greyjoy(+3) - Martell(+4)"
+157,5,Westeros,Tyrell,"2026-09-23 06:56:12","Wildlings Attack: Tyrell deployed a power of [2] against the wildlings."
+158,5,Westeros,Stark,"2026-09-23 06:59:43","Wildlings Attack: Stark deployed a power of [1] against the wildlings."
+159,5,Westeros,Lannister,"2026-09-23 07:24:37","Wildlings Attack: Lannister deployed a power of [3] against the wildlings."
+160,5,Westeros,Martell,"2026-09-23 07:32:28","Wildlings Attack: Martell deployed a power of [3] against the wildlings."
+161,5,Westeros,Baratheon,"2026-09-23 08:53:39","Wildlings Attack: Baratheon deployed a power of [5] against the wildlings."
+162,5,Westeros,Greyjoy,"2026-09-23 16:45:38","Wildlings Attack: Greyjoy deployed a power of [2] against the wildlings."
+163,5,Westeros,,"2026-09-23 16:45:38","Drawn Wildling card: A King Beyond the Wall"
+164,5,Westeros,Baratheon,"2026-09-23 18:19:14","The crowds of Wildlings have been blown away by the armies of Westeros!
+- Baratheon moved his token to the top position of the King's Court track."
+165,5,Planning,Baratheon,"2026-09-23 18:26:13","Baratheon set his orders."
+166,5,Planning,Stark,"2026-09-23 18:31:18","Stark set his orders."
+167,5,Planning,Greyjoy,"2026-09-23 18:50:03","Greyjoy set his orders."
+168,5,Planning,Martell,"2026-09-23 18:53:13","Martell set his orders."
+169,5,Planning,Lannister,"2026-09-23 20:08:19","Lannister set his orders."
+170,5,Planning,Tyrell,"2026-09-23 23:15:29","Tyrell set his orders."
+171,5,"Messenger Raven",Baratheon,"2026-09-24 05:59:12","Baratheon decided to look in the Wildling deck."
+172,5,Raid,,"2026-09-24 05:59:37","Unusable Raid Order has been removed from White Harbor."
+173,5,Raid,,"2026-09-24 05:59:37","Unusable Raid Order has been removed from The Boneway."
+174,5,Raid,Baratheon,"2026-09-24 05:59:37","Baratheon knows things."
+175,5,Raid,Lannister,"2026-09-24 06:25:34","Lannister raided the Raid Order in Crackclaw Point."
+176,5,March,Baratheon,"2026-09-24 06:44:00","Baratheon marched out of The Reach. -> Battle!
+[Attack] 2026/09/24, 06:44: Baratheon is attacking Tyrell in Dornish Marches from The Reach with 2 Knights"
+177,5,Battle,Baratheon,"2026-09-24 06:44:03","Baratheon chose (4) Stannis Baratheon to lead his forces."
+178,5,Battle,Tyrell,"2026-09-24 09:01:07","Tyrell chose (2) Randyll Tarly to lead his forces."
+179,5,Battle,Tyrell,"2026-09-24 09:01:14","Tyrell lost the battle and withdrew to Three Towers."
+180,5,March,Stark,"2026-09-24 09:05:44","Stark marched out of The Twins
+- to Widow's Watch with 1 Footmen."
+181,5,March,Martell,"2026-09-24 09:25:38","Martell removed his March(-1) Order in Storms End."
+182,5,March,Tyrell,"2026-09-24 21:36:27","Tyrell removed his March(-1) Order in West Summer Sea."
+183,5,March,Greyjoy,"2026-09-24 22:01:06","Greyjoy removed his March(-1) Order in Seagard."
+184,5,March,Baratheon,"2026-09-24 22:07:41","Baratheon marched out of Kingswood
+- to The Reach with 1 Knights."
+185,5,March,Martell,"2026-09-25 12:47:16","Martell has set sail from East Summer Sea. -> Battle!
+[Attack] 2026/09/25, 12:47: Martell is attacking Baratheon in Shipbreaker Bay from East Summer Sea with 1 Ships"
+186,5,Battle,Martell,"2026-09-25 12:47:46","Martell chose (0) Doran Martell to lead his forces."
+187,5,Battle,Baratheon,"2026-09-25 14:52:43","Baratheon chose (0) Patchface to lead his forces."
+188,5,Battle,Martell,"2026-09-25 15:22:44","Martell used Doran's special ability to move House Baratheon to the bottom of the King's Court track."
+189,5,Battle,Martell,"2026-09-25 15:22:46","Martell lost the battle and withdrew to East Summer Sea."
+190,5,Battle,Baratheon,"2026-09-25 15:24:15","Baratheon resolved (0) Patchface's special ability.
+- Baratheon discarded the house card (4) The Red Viper."
+191,5,March,Tyrell,"2026-09-26 09:10:18","Tyrell removed his March Order in Oldtown."
+192,5,March,Greyjoy,"2026-09-26 09:41:01","Greyjoy marched out of Winterfell
+- to Moat Cailin with 1 Footmen.
+- to Greywater Watch with 1 Knights."
+193,5,March,Baratheon,"2026-09-26 12:11:14","Baratheon has set sail from Shipbreaker Bay. -> Battle!
+[Attack] 2026/09/26, 12:11: Baratheon is attacking Martell in East Summer Sea from Shipbreaker Bay with 3 Ships"
+194,5,Battle,Baratheon,"2026-09-26 12:11:17","Baratheon chose (2) Brienne of Tarth to lead his forces."
+195,5,Battle,Martell,"2026-09-26 12:31:44","Martell chose (2) Darkstar to lead his forces."
+196,5,Battle,Baratheon,"2026-09-26 12:35:20","Baratheon lost the battle and withdrew to Shipbreaker Bay."
+197,5,"Consolidate Power",Lannister,"2026-09-26 13:52:10","Lannister resolved his special Consolidate Power Order token in Lannisport and mustered new units:
+- 1 Siege Engines |"
+198,5,"Consolidate Power",Baratheon,"2026-09-26 23:00:28","Baratheon resolved his Consolidate Power Order in Port of Dragonstone. New Power Tokens: +1"
+199,5,"Consolidate Power",Baratheon,"2026-09-27 02:01:59","Baratheon resolved his special Consolidate Power Order token in Dragonstone and mustered new units:
+- 1 Knights |"
+200,5,"Consolidate Power",,"2026-09-27 02:01:59","Houses consolidate new power:
+- Lannister(+3) - Stark(+2) - Tyrell(+2) - Greyjoy(+3) - Martell(+4)"
+201,6,Westeros,,"2026-09-27 02:01:59","Lannister got new supplies (6)."
+202,6,Westeros,,"2026-09-27 02:01:59","Baratheon got new supplies (2)."
+203,6,Westeros,,"2026-09-27 02:01:59","Stark got new supplies (1)."
+204,6,Westeros,,"2026-09-27 02:01:59","Martell got new supplies (4)."
+205,6,Westeros,,"2026-09-27 02:01:59","Tyrell got new supplies (3)."
+206,6,Westeros,,"2026-09-27 02:01:59","Greyjoy got new supplies (5)."
+207,6,Westeros,,"2026-09-27 02:01:59","Game of Thrones - Houses consolidated new powers:
+- Baratheon(+5) - Lannister(+4) - Stark(+1) - Tyrell(+1) - Greyjoy(+3) - Martell(+3)"
+208,6,Westeros,Baratheon,"2026-09-27 02:02:32","Wildlings Attack: Baratheon deployed a power of [0] against the wildlings."
+209,6,Westeros,Lannister,"2026-09-27 06:43:04","Wildlings Attack: Lannister deployed a power of [4] against the wildlings."
+210,6,Westeros,Stark,"2026-09-27 07:11:47","Wildlings Attack: Stark deployed a power of [0] against the wildlings."
+211,6,Westeros,Tyrell,"2026-09-27 07:46:59","Wildlings Attack: Tyrell deployed a power of [0] against the wildlings."
+212,6,Westeros,Martell,"2026-09-27 08:11:22","Wildlings Attack: Martell deployed a power of [2] against the wildlings."
+213,6,Westeros,Greyjoy,"2026-09-27 09:03:20","Wildlings Attack: Greyjoy deployed a power of [0] against the wildlings."
+214,6,Westeros,,"2026-09-27 09:03:20","Drawn Wildling card: Silence at the Wall"
+215,6,Westeros,,"2026-09-27 09:03:20","The crowds of Wildlings have been blown away by the armies of Westeros!
+- Nothing happens."
+216,6,Planning,Greyjoy,"2026-09-27 09:27:59","Greyjoy set his orders."
+217,6,Planning,Martell,"2026-09-27 09:46:43","Martell set his orders."
+218,6,Planning,Stark,"2026-09-27 10:05:51","Stark set his orders."
+219,6,Planning,Lannister,"2026-09-27 11:12:34","Lannister set his orders."
+220,6,Planning,Baratheon,"2026-09-27 18:45:43","Baratheon set his orders."
+221,6,Planning,Tyrell,"2026-09-28 18:42:15","Tyrell set his orders."
+222,6,"Messenger Raven",Lannister,"2026-09-28 23:00:24","Lannister decided to look in the Wildling deck."
+223,6,Raid,,"2026-09-28 23:00:37","Unusable Raid Order has been removed from Winterfell."
+224,6,Raid,,"2026-09-28 23:00:37","Unusable Raid Order has been removed from Moat Cailin."
+225,6,Raid,,"2026-09-28 23:00:37","Unusable Raid Order has been removed from Prince's Pass."
+226,6,Raid,Lannister,"2026-09-28 23:00:37","Lannister placed the card at the bottom of the Wildling deck."
+227,6,Raid,Baratheon,"2026-09-28 23:03:31","Baratheon raided the Support Order in Harrenhal."
+228,6,Raid,,"2026-09-28 23:03:31","Unusable Raid Order has been removed from The Reach."
+229,6,March,Lannister,"2026-09-28 23:06:20","Lannister marched out of Lannisport
+- to Searoad Marches with 1 Siege Engines, 1 Knights and 1 Footmen."
+230,6,March,Baratheon,"2026-09-28 23:54:29","Baratheon marched out of Dornish Marches. -> Battle!
+[Attack] 2026/09/28, 23:54: Baratheon is attacking Martell in Prince's Pass from Dornish Marches with 2 Knights"
+231,6,Battle,Baratheon,"2026-09-28 23:54:33","Baratheon chose (1) Salladhor Saan to lead his forces."
+232,6,Battle,Martell,"2026-09-29 06:44:19","Martell chose (1) Nymeria Sand to lead his forces."
+233,6,Battle,Martell,"2026-09-29 06:44:29","Martell lost the battle and withdrew to Starfall."
+234,6,March,Stark,"2026-09-29 07:23:49","Stark has sailed from The Shivering Sea
+- for The Narrow Sea with 1 Ships."
+235,6,March,Martell,"2026-09-29 11:17:20","Martell has set sail from East Summer Sea. -> Battle!
+[Attack] 2026/09/29, 11:17: Martell is attacking Baratheon in Shipbreaker Bay from East Summer Sea with 1 Ships"
+236,6,Battle,Stark,"2026-09-29 11:20:30","Stark supports Baratheon with a fighting strength of 3."
+237,6,Battle,,"2026-09-29 11:20:30","Baratheon chose (2) Ser Davos Seaworth to lead his forces."
+238,6,Battle,Martell,"2026-09-29 11:38:57","Martell chose (3) Areo Hotah to lead his forces."
+239,6,Battle,Martell,"2026-09-29 11:39:00","Martell lost the battle and withdrew to East Summer Sea."
+240,6,March,Tyrell,"2026-09-29 23:48:47","Tyrell marched out of Highgarden
+- to Three Towers with 1 Footmen."
+241,6,March,Greyjoy,"2026-09-30 06:12:24","Greyjoy has set sail from Ironman's Bay. -> Battle!
+[Attack] 2026/09/30, 06:12: Greyjoy is attacking Lannister in The Golden Sound from Ironman's Bay with 1 Ships"
+242,6,Battle,Greyjoy,"2026-09-30 06:14:03","Greyjoy chose (0) Aeron Damphair to lead his forces."
+243,6,Battle,Lannister,"2026-09-30 07:16:42","Lannister chose (2) Ser Jaime Lannister to lead his forces."
+244,6,Battle,Greyjoy,"2026-09-30 16:19:17","Greyjoy used Aeron's special ability to choose another house card. Greyjoy chose (3) Victarion Greyjoy to lead his forces."
+245,6,Battle,Greyjoy,"2026-09-30 16:19:18","Greyjoy decided to use the Valyrian Steel Blade!"
+246,6,Battle,Lannister,"2026-09-30 17:55:30","Lannister lost the battle and withdrew to Port of Lannisport."
+247,6,March,Lannister,"2026-09-30 18:01:13","Lannister marched out of Searoad Marches
+- to Lannisport with 1 Footmen.
+- to Blackwater with 1 Siege Engines, 1 Knights and 1 Footmen."
+248,6,March,Baratheon,"2026-09-30 23:30:17","Baratheon marched out of Dragonstone
+- to King's Landing with 1 Footmen. -> Battle!
+[Attack] 2026/09/30, 23:30: Baratheon is attacking Martell in Storms End from Dragonstone with 1 Knights"
+249,6,Battle,Baratheon,"2026-09-30 23:30:23","Baratheon chose (1) Melisandre to lead his forces."
+250,6,Battle,Martell,"2026-10-01 06:31:37","Martell chose (1) Arianne Martell to lead his forces."
+251,6,Battle,Martell,"2026-10-01 06:31:46","Martell lost the battle and was not able to withdraw his units.
+- Following units were killed: 1 Footmen |"
+252,6,March,Stark,"2026-10-01 08:26:20","Stark marched out of White Harbor
+- to The Eyrie with 1 Knights and defeated the deployed neutral forces there."
+253,6,March,Martell,"2026-10-01 09:15:36","Martell marched out of Starfall
+- to Yronwood with 1 Footmen."
+254,6,March,Tyrell,"2026-10-01 18:57:49","Tyrell marched out of Three Towers -> Battle!
+[Attack] 2026/10/01, 18:57: Tyrell is attacking Baratheon in Prince's Pass from Three Towers with 2 Footmen and 1 Knights"
+255,6,Battle,Martell,"2026-10-01 19:49:21","Martell supports Tyrell with a fighting strength of 2."
+256,6,Battle,Baratheon,"2026-10-01 20:18:30","Baratheon chose (0) Patchface to lead his forces."
+257,6,Battle,Tyrell,"2026-10-02 19:58:17","Tyrell chose (3) Ser Loras Tyrell to lead his forces."
+258,6,Battle,Baratheon,"2026-10-02 20:03:10","Baratheon lost the battle and withdrew to Dornish Marches."
+259,6,Battle,Baratheon,"2026-10-02 20:03:20","Baratheon resolved (0) Patchface's special ability.
+- Baratheon discarded the house card (1) Alester Florent."
+260,6,March,Greyjoy,"2026-10-02 20:44:32","Greyjoy removed his March Order in Greywater Watch."
+261,6,March,Lannister,"2026-10-02 23:40:03","Lannister marched out of Blackwater -> Battle!
+[Attack] 2026/10/02, 23:40: Lannister is attacking Baratheon in Crackclaw Point from Blackwater with 1 Footmen, 2 Knights and 1 Siege Engines"
+262,6,Battle,Stark,"2026-10-03 01:38:48","Stark supports Baratheon with a fighting strength of 3."
+263,6,Battle,Lannister,"2026-10-03 07:52:40","Lannister chose (4) Tywin Lannister to lead his forces."
+264,6,Battle,Baratheon,"2026-10-03 17:13:13","Baratheon chose (4) Stannis Baratheon to lead his forces."
+265,6,Battle,Baratheon,"2026-10-03 17:13:18","Baratheon lost the battle and withdrew to Storms End."
+266,6,March,Stark,"2026-10-03 17:29:00","Stark marched out of Karhold. -> Battle!
+[Attack] 2026/10/03, 17:29: Stark is attacking Greyjoy in Moat Cailin from Karhold with 1 Footmen"
+267,6,Battle,Stark,"2026-10-03 17:29:58","Stark chose (3) Robb Stark to lead his forces."
+268,6,Battle,Greyjoy,"2026-10-03 22:22:50","Greyjoy chose (1) Asha Greyjoy to lead his forces."
+269,6,Battle,Stark,"2026-10-03 22:35:51","Greyjoy lost the battle and was forced to withdraw to Greywater Watch."
+270,6,March,Martell,"2026-10-03 23:18:57","Martell marched out of Sunspear. -> Battle!
+[Attack] 2026/10/03, 23:18: Martell is attacking Baratheon in Storms End from Sunspear with 2 Footmen"
+271,6,Battle,,"2026-10-03 23:18:57","Martell chose (2) Obara Sand to lead his forces."
+272,6,Battle,Baratheon,"2026-10-04 15:51:25","Baratheon chose (3) Renly Baratheon to lead his forces."
+273,6,Battle,Martell,"2026-10-04 16:39:04","Martell lost the battle and withdrew to Sunspear."
+274,6,Battle,Baratheon,"2026-10-04 17:05:18","Baratheon resolved (3) Renly Baratheon's special ability.
+- a Footmen unit in Storms End has been upgraded to a Knight."
+275,6,March,Tyrell,"2026-10-04 21:04:45","Tyrell marched out of Prince's Pass. -> Battle!
+[Attack] 2026/10/04, 21:04: Tyrell is attacking Baratheon in Dornish Marches from Prince's Pass with 1 Footmen and 1 Knights"
+276,6,Battle,Tyrell,"2026-10-04 21:05:02","Tyrell chose (0) Queen of Thorns to lead his forces."
+277,6,Battle,Baratheon,"2026-10-04 21:08:45","Baratheon chose (1) Salladhor Saan to lead his forces."
+278,6,Battle,Baratheon,"2026-10-04 21:08:49","Baratheon lost the battle and was not able to withdraw his units.
+- Following units were killed: 2 Knights |"
+279,6,March,Tyrell,"2026-10-04 21:52:51","Tyrell has set sail from West Summer Sea. -> Battle!
+[Attack] 2026/10/04, 21:52: Tyrell is attacking Martell in East Summer Sea from West Summer Sea with 1 Ships"
+280,6,Battle,Baratheon,"2026-10-04 21:59:33","Baratheon supports Tyrell with a fighting strength of 3."
+281,6,Battle,,"2026-10-04 21:59:33","Tyrell chose (4) Mace Tyrell to lead his forces."
+282,6,Battle,Martell,"2026-10-05 07:06:48","Martell chose (1) Arianne Martell to lead his forces."
+283,6,Battle,Martell,"2026-10-05 07:07:01","Martell lost the battle and withdrew to Sea of Dorne.
+- Following units were killed: 1 Ships |"
+284,6,"Consolidate Power",,"2026-10-05 07:07:01","Houses consolidate new power:
+- Lannister(+2) - Stark(+1) - Tyrell(+2) - Greyjoy(+4) - Martell(+2)"
+285,7,Westeros,,"2026-10-05 07:07:01","Lannister got new supplies (5)."
+286,7,Westeros,,"2026-10-05 07:07:01","Baratheon got new supplies (2)."
+287,7,Westeros,,"2026-10-05 07:07:01","Stark got new supplies (2)."
+288,7,Westeros,,"2026-10-05 07:07:01","Martell got new supplies (3)."
+289,7,Westeros,,"2026-10-05 07:07:01","Tyrell got new supplies (4)."
+290,7,Westeros,,"2026-10-05 07:07:01","Greyjoy got new supplies (5)."
+291,7,Westeros,,"2026-10-05 07:07:01","Game of Thrones - Houses consolidated new powers:
+- Stark(+1) - Tyrell(+3) - Greyjoy(+2) - Martell(+1)"
+292,7,Westeros,Greyjoy,"2026-10-05 07:15:19","'Put To the Sword' - The holder of the Valyrian Steel Blade chose the following event: 'Rains of Autumn (W)'"
+293,7,Planning,Greyjoy,"2026-10-05 07:16:21","Greyjoy set his orders."
+294,7,Planning,Lannister,"2026-10-05 07:51:03","Lannister set his orders."
+295,7,Planning,Baratheon,"2026-10-05 08:07:51","Baratheon set his orders."
+296,7,Planning,Stark,"2026-10-05 08:15:24","Stark set his orders."
+297,7,Planning,Martell,"2026-10-05 08:49:46","Martell set his orders."
+298,7,Planning,Tyrell,"2026-10-05 10:06:59","Tyrell set his orders."
+299,7,"Messenger Raven",Lannister,"2026-10-05 10:45:16","Lannister decided to look in the Wildling deck."
+300,7,Raid,,"2026-10-05 10:45:34","Unusable Raid Order has been removed from Seagard."
+301,7,Raid,Lannister,"2026-10-05 10:45:34","Lannister knows things."
+302,7,Raid,Baratheon,"2026-10-05 12:57:47","Baratheon raided the Support Order in The Boneway."
+303,7,March,Lannister,"2026-10-05 14:00:02","Lannister marched out of Crackclaw Point
+- to Blackwater with 1 Knights. -> Battle!
+[Attack] 2026/10/05, 14:00: Lannister is attacking Baratheon in King's Landing from Crackclaw Point with 1 Knights and 1 Siege Engines"
+304,7,Battle,,"2026-10-05 14:00:02","Baratheon chose (2) Brienne of Tarth to lead his forces."
+305,7,Battle,Lannister,"2026-10-05 14:00:05","Lannister chose (0) Cersei Lannister to lead his forces."
+306,7,Battle,Baratheon,"2026-10-05 14:48:51","Baratheon lost the battle and withdrew to Kingswood."
+307,7,Battle,Lannister,"2026-10-05 14:58:28","Lannister resolved (0) Cersei Lannister's special ability.
+- the March Order in Dragonstone has been removed."
+308,7,March,Baratheon,"2026-10-05 15:46:34","Baratheon marched out of The Reach. -> Battle!
+[Attack] 2026/10/05, 15:46: Baratheon is attacking Lannister in King's Landing from The Reach with 1 Knights"
+309,7,Battle,Lannister,"2026-10-05 16:09:45","Lannister chose (1) Ser Kevan Lannister to lead his forces."
+310,7,Battle,Baratheon,"2026-10-05 20:12:10","Baratheon chose (3) Renly Baratheon to lead his forces."
+311,7,Battle,Lannister,"2026-10-05 20:15:18","Lannister lost the battle and withdrew to Blackwater.
+- Following units were killed: 1 Siege Engines |"
+312,7,March,Stark,"2026-10-06 08:42:43","Stark marched out of Moat Cailin
+- to Widow's Watch with 1 Footmen."
+313,7,March,Martell,"2026-10-06 11:18:37","Martell has sailed from the Port of Sunspear
+- for East Summer Sea with 1 Ships."
+314,7,March,Tyrell,"2026-10-06 11:53:28","Tyrell marched out of Dornish Marches
+- to The Reach with 1 Knights."
+315,7,March,Greyjoy,"2026-10-06 15:10:47","Greyjoy marched out of Greywater Watch
+- to Winterfell with 1 Knights and 1 Footmen."
+316,7,March,Lannister,"2026-10-06 15:24:50","Lannister has set sail from Port of Lannisport. -> Battle!
+[Attack] 2026/10/06, 15:24: Lannister is attacking Greyjoy in The Golden Sound from Port of Lannisport with 1 Ships"
+317,7,Battle,Lannister,"2026-10-06 15:25:10","Lannister chose (1) Tyrion Lannister to lead his forces."
+318,7,Battle,Greyjoy,"2026-10-06 15:50:58","Greyjoy chose (4) Euron Crow's Eye to lead his forces."
+319,7,Battle,Lannister,"2026-10-06 17:58:09","Lannister used Tyrion's special ability to cancel his opponent's house card and returned it to his hand!"
+320,7,Battle,Lannister,"2026-10-06 17:58:12","Lannister lost the battle and withdrew to Port of Lannisport."
+321,7,March,Stark,"2026-10-06 20:29:07","Stark marched out of Widow's Watch
+- to White Harbor with 1 Footmen. -> Battle!
+[Attack] 2026/10/06, 20:29: Stark is attacking Lannister in Crackclaw Point from Widow's Watch with 1 Footmen"
+322,7,Battle,Baratheon,"2026-10-06 20:53:36","Baratheon supports Stark with a fighting strength of 4."
+323,7,Battle,Lannister,"2026-10-06 22:05:28","Lannister chose (3) Ser Gregor Clegane to lead his forces."
+324,7,Battle,Stark,"2026-10-06 22:20:39","Stark chose (2) Greatjon Umber to lead his forces."
+325,7,Battle,Lannister,"2026-10-06 22:26:57","Lannister lost the battle and was not able to withdraw his units.
+- Following units were killed: 1 Footmen |"
+326,7,March,Martell,"2026-10-07 06:41:59","Martell marched out of Yronwood
+- to The Boneway with 1 Footmen."
+327,7,March,Tyrell,"2026-10-07 07:52:55","Tyrell has set sail from West Summer Sea. -> Battle!
+[Attack] 2026/10/07, 07:52: Tyrell is attacking Greyjoy in Sunset Sea from West Summer Sea with 1 Ships"
+328,7,Battle,,"2026-10-07 07:52:55","Greyjoy chose (4) Euron Crow's Eye to lead his forces."
+329,7,Battle,Tyrell,"2026-10-07 07:52:59","Tyrell chose (1) Margaery Tyrell to lead his forces."
+330,7,Battle,Tyrell,"2026-10-07 07:53:05","Tyrell lost the battle and withdrew to West Summer Sea."
+331,7,March,Greyjoy,"2026-10-07 18:35:57","Greyjoy marched out of Winterfell
+- to Moat Cailin with 1 Footmen. -> Battle!
+[Attack] 2026/10/07, 18:35: Greyjoy is attacking Stark in White Harbor from Winterfell with 1 Knights"
+332,7,Battle,Greyjoy,"2026-10-07 18:36:01","Greyjoy chose (2) Balon Greyjoy to lead his forces."
+333,7,Battle,Stark,"2026-10-07 18:38:22","Stark chose (2) Roose Bolton to lead his forces."
+334,7,Battle,Greyjoy,"2026-10-07 20:03:21","Greyjoy decided to use the Valyrian Steel Blade!"
+335,7,Battle,Stark,"2026-10-07 20:41:11","Stark lost the battle and withdrew to The Fingers."
+336,7,"Consolidate Power",Stark,"2026-10-07 20:41:17","Stark resolved his Consolidate Power Order in The Eyrie. New Power Tokens: +2"
+337,7,"Consolidate Power",Martell,"2026-10-07 21:38:49","Martell resolved his special Consolidate Power Order token in Sunspear and mustered new units:
+- 1 Upgrades to a Knight | 1 Upgrades to a Siege Engine |"
+338,7,"Consolidate Power",Tyrell,"2026-10-08 13:27:55","Tyrell resolved his special Consolidate Power Order token in Oldtown and mustered new units:
+- 1 Knights |"
+339,7,"Consolidate Power",,"2026-10-08 13:27:55","Houses consolidate new power:
+- Baratheon(+1) - Tyrell(+4) "
+340,8,Westeros,Lannister,"2026-10-08 13:51:16","Lannister mustered new units:
+- 1 Footmen | 1 Upgrades to a Knight | 1 Upgrades to a Siege Engine | 1 Ships |"
+341,8,Westeros,Baratheon,"2026-10-08 22:20:30","Baratheon mustered new units:
+- 2 Knights |"
+342,8,Westeros,Stark,"2026-10-09 08:35:52","Stark mustered new units:
+- 1 Footmen | 1 Ships |"
+343,8,Westeros,Martell,"2026-10-09 09:14:08","Martell mustered new units:
+- 2 Upgrades to a Knight | 2 Ships |"
+344,8,Westeros,Tyrell,"2026-10-09 09:28:39","Tyrell mustered new units:
+- 1 Footmen | 1 Upgrades to a Knight | 1 Knights | 1 Ships |"
+345,8,Westeros,Greyjoy,"2026-10-09 15:36:54","Greyjoy mustered new units:
+- 2 Upgrades to a Knight | 2 Siege Engines | 1 Ships |"
+346,8,Westeros,Greyjoy,"2026-10-09 15:37:05","Greyjoy exerted a power of [13] for the Iron Throne track."
+347,8,Westeros,Stark,"2026-10-09 15:46:46","Stark exerted a power of [0] for the Iron Throne track."
+348,8,Westeros,Tyrell,"2026-10-09 16:02:13","Tyrell exerted a power of [0] for the Iron Throne track."
+349,8,Westeros,Martell,"2026-10-09 16:16:01","Martell exerted a power of [0] for the Iron Throne track."
+350,8,Westeros,Lannister,"2026-10-09 21:41:20","Lannister exerted a power of [7] for the Iron Throne track."
+351,8,Westeros,Baratheon,"2026-10-10 22:25:36","Baratheon exerted a power of [3] for the Iron Throne track."
+352,8,Westeros,Lannister,"2026-10-11 10:56:06","Lannister resolved tied bids. New order of the Iron Throne track:
+- [3] Baratheon | [2] Lannister | [5] Stark | [4] Tyrell | [1] Greyjoy | [6] Martell |"
+353,8,Westeros,Lannister,"2026-10-11 10:56:22","Lannister exerted a power of [7] for the Fiefdoms track."
+354,8,Westeros,Greyjoy,"2026-10-11 10:58:52","Greyjoy exerted a power of [0] for the Fiefdoms track."
+355,8,Westeros,Baratheon,"2026-10-11 10:58:58","Baratheon exerted a power of [4] for the Fiefdoms track."
+356,8,Westeros,Stark,"2026-10-11 11:27:56","Stark exerted a power of [1] for the Fiefdoms track."
+357,8,Westeros,Tyrell,"2026-10-11 16:50:19","Tyrell exerted a power of [3] for the Fiefdoms track."
+358,8,Westeros,Martell,"2026-10-12 00:18:35","Martell exerted a power of [3] for the Fiefdoms track."
+359,8,Westeros,Greyjoy,"2026-10-12 15:08:33","Greyjoy resolved tied bids. New order of the Fiefdoms track:
+- [2] Baratheon | [1] Lannister | [5] Stark | [4] Tyrell | [6] Greyjoy | [3] Martell |"
+360,8,Westeros,Greyjoy,"2026-10-12 15:09:18","Greyjoy exerted a power of [5] for the King's Court track."
+361,8,Westeros,Martell,"2026-10-12 15:15:00","Martell exerted a power of [8] for the King's Court track."
+362,8,Westeros,Baratheon,"2026-10-12 15:24:02","Baratheon exerted a power of [9] for the King's Court track."
+363,8,Westeros,Stark,"2026-10-12 15:25:18","Stark exerted a power of [7] for the King's Court track."
+364,8,Westeros,Lannister,"2026-10-12 15:31:56","Lannister exerted a power of [5] for the King's Court track."
+365,8,Westeros,Tyrell,"2026-10-12 20:40:03","Tyrell exerted a power of [9] for the King's Court track."
+366,8,Westeros,Greyjoy,"2026-10-12 22:02:19","Greyjoy resolved tied bids. New order of the King's Court track:
+- [1] Baratheon | [6] Lannister | [4] Stark | [2] Tyrell | [5] Greyjoy | [3] Martell |"
+367,8,Westeros,Lannister,"2026-10-12 22:13:14","'Put To the Sword' - The holder of the Valyrian Steel Blade chose the following event: 'Rains of Autumn (W)'"
+368,8,Planning,Lannister,"2026-10-12 22:14:05","Lannister set his orders."
+369,8,Planning,Baratheon,"2026-10-12 22:25:16","Baratheon set his orders."
+370,8,Planning,Greyjoy,"2026-10-12 22:42:01","Greyjoy set his orders."
+371,8,Planning,Stark,"2026-10-12 22:54:50","Stark set his orders."
+372,8,Planning,Martell,"2026-10-13 09:03:50","Martell set his orders."
+373,8,Planning,Tyrell,"2026-10-13 20:03:21","Tyrell set his orders."
+374,8,"Messenger Raven",Baratheon,"2026-10-26 17:13:35","Baratheon decided to look in the Wildling deck."
+375,8,"Messenger Raven",Baratheon,"2026-11-08 09:02:24","Baratheon knows things."
+376,8,Raid,Greyjoy,"2026-11-08 15:55:00","Greyjoy raided the Raid Order in Riverrun."
+377,8,Raid,,"2026-11-08 15:55:00","Unusable Raid Order has been removed from Port of Lannisport."
+378,8,Raid,,"2026-11-08 15:55:00","Unusable Raid Order has been removed from Winterfell."
+379,8,Raid,Baratheon,"2026-11-08 19:06:56","Baratheon raided the Raid Order in Crackclaw Point."
+380,8,Raid,,"2026-11-08 19:06:56","Unusable Raid Order has been removed from East Summer Sea."
+381,8,Raid,Tyrell,"2026-11-09 07:55:30","Tyrell removed his Raid Order in Prince's Pass."
+382,8,Raid,Tyrell,"2026-11-09 07:55:35","Tyrell raided the Support Order in Kingswood."
+383,8,March,Greyjoy,"2026-11-12 15:56:46","Greyjoy marched out of Pyke
+- to Greywater Watch with 1 Footmen. -> Battle!
+[Attack] 2026/11/12, 15:56: Greyjoy is attacking Lannister in Riverrun from Pyke with 1 Siege Engines"
+384,8,Battle,,"2026-11-12 15:56:46","Lannister chose (2) The Hound to lead his forces."
+385,8,Battle,Greyjoy,"2026-11-12 15:56:49","Greyjoy chose (3) Victarion Greyjoy to lead his forces."
+386,8,Battle,Lannister,"2026-11-12 17:50:30","Lannister lost the battle and was not able to withdraw his units.
+- Following units were killed: 1 Siege Engines |"
+387,,"Game End",,"2026-11-12 17:50:32","Greyjoy wins this game of thrones!"
