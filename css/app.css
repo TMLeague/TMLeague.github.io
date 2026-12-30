@@ -156,23 +156,55 @@ a,
         outline: solid 1px #222;
     }
 
+.league-grid {
+    gap: .5rem;
+    padding-bottom: 1rem;
+    align-content: stretch;
+}
+
 .btn-league {
+    position: relative;
+    flex: 0 1 calc(50% - .25rem);
+    min-height: 9rem;
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-    text-shadow: 0 0 3px #222, 0 0 5px #222;
+    text-shadow: 0 0 3px #000, 0 0 6px #000, 0 1px 2px #000;
     border: solid 1px #333;
+    overflow: hidden;
 }
+
+    .btn-league::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(rgba(0, 0, 0, .25), rgba(0, 0, 0, .45));
+        pointer-events: none;
+    }
+
+    .btn-league > span {
+        position: relative;
+        z-index: 1;
+        background: rgba(0, 0, 0, .55);
+        padding: .35em .8em;
+        border-radius: .5rem;
+    }
 
     .btn-league:hover,
     .btn-league:focus {
-        text-shadow: 0 0 3px #222, 0 0 5px #222;
+        text-shadow: 0 0 3px #000, 0 0 6px #000, 0 1px 2px #000;
         border: solid 4px #2A2A2A;
     }
 
     .btn-league:active {
-        text-shadow: 0 0 3px #222, 0 0 5px #222;
+        text-shadow: 0 0 3px #000, 0 0 6px #000, 0 1px 2px #000;
         border: solid 6px #222 !important;
+    }
+
+    @media (max-height: 500px) {
+        .btn-league {
+            min-height: 6.5rem;
+        }
     }
 
 /* Scrollbar */
