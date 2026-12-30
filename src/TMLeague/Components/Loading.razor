@@ -1,7 +1,8 @@
-﻿<div class="container" style="min-height: @($"{SizeValue}{SizeUnit}"); min-width: @($"{SizeValue}{SizeUnit}")">
+﻿<div class="container d-flex flex-column align-items-center" style="min-height: @($"{SizeValue}{SizeUnit}"); min-width: @($"{SizeValue}{SizeUnit}")">
     <div class="h1 spinner-border text-primary m-auto" style="width: @Size; height: @Size;" role="status">
-        <span class="sr-only"></span>
+        <span class="visually-hidden">Loading...</span>
     </div>
+    <p class="lead mt-3" aria-hidden="true">Loading...</p>
 </div>
 
 @code

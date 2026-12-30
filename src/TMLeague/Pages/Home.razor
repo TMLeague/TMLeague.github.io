@@ -3,8 +3,9 @@
 
 <PageTitle>Thronemaster leagues</PageTitle>
 
-<p class="lead d-none d-sm-block d-md-block d-lg-block d-xl-block">
-    Rankings, halls of fame and summaries of thronemaster leagues.
+<h1 class="mb-1">Thronemaster Leagues</h1>
+<p class="lead mb-3">
+    Rankings, halls of fame and summaries of thronemaster leagues. Choose a league:
 </p>
 
 @if (HomeVm == null)
@@ -17,10 +18,10 @@ else if (HomeVm.Leagues.Count == 0)
 }
 else
 {
-    <div class="d-flex flex-wrap w-100 h-100">
+    <div class="d-flex flex-wrap w-100 flex-grow-1 league-grid">
         @foreach (var league in HomeVm.Leagues)
         {
-            <a class="btn btn-primary btn-league btn-league d-flex w-50 m-0"
+            <a class="btn btn-primary btn-league d-flex"
                style="@(league.BackgroundImage == null ? "" : $"background-image: url('{league.BackgroundImage}');")"
                href="@RouteProvider.GetLeagueIndexRoute(league.Id)">
                 <span class="h2 m-auto">@league.Name</span>
